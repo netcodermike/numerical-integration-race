@@ -16,6 +16,8 @@ python -m http.server 8000 --bind 127.0.0.1
 
 Start with the provided example. Adjust the controls and select **Update** to recompute. Sliders refresh the result as you move them.
 
+Use **Table metric** to switch between absolute error, raw integral estimates, and observed convergence order. The order compares errors from successive doublings and is omitted when either error is at round-off level.
+
 ## Method
 
 Composite midpoint, trapezoidal and Simpson’s rules integrate over [0, 1]. The error plot uses base-10 logarithms and floors round-off-level errors at 10⁻¹⁵.
